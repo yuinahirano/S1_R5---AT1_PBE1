@@ -15,7 +15,7 @@ app.post('/login', (req, res) => {
 
         }
 
-        //se não for exatamente igual ao usuario e senha estabelecido, dar erro de autentificação
+        //se não for exatamente igual ao usuario e senha estabelecido, mostrar mensagem de erro
         res.status(400).json({ errorMessage: `Erro na autentificação!` });
 
 
